@@ -60,7 +60,7 @@ def build(nums):
     idx = 0
     "idx:L-N+n+1"
     while len(new_nums) > 12:
-        end = len(new_nums) - 10
+        end = len(new_nums) - 11
         if start >= end:
             rem = min(new_nums)
             new_nums.remove(rem)
